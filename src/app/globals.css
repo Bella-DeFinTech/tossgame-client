@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Silkscreen';
+  src: url('/fonts/silkscreen-regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NotoEmoji';
+  src: url('/fonts/NotoEmoji-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  background: #051B2C;
+  font-family: 'Silkscreen', system-ui, -apple-system, sans-serif;
+  color: #F5EED5;
+}
+
+button {
+  cursor: pointer !important;
+}
